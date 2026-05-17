@@ -1,0 +1,82 @@
+[
+  {
+    "id": 1,
+    "name": "Arroz largo fino 1 kg",
+    "category": "almacen",
+    "type": "arroz",
+    "price": 1450,
+    "stock": 120,
+    "image": "https://images.unsplash.com/photo-1586201375761-83865001e31c?auto=format&fit=crop&w=900&q=80",
+    "description": "Bolsa de arroz largo fino para venta minorista o mayorista."
+  },
+  {
+    "id": 2,
+    "name": "Fideos tallarin 500 g",
+    "category": "almacen",
+    "type": "pastas",
+    "price": 980,
+    "stock": 160,
+    "image": "https://images.unsplash.com/photo-1551462147-37885acc36f1?auto=format&fit=crop&w=900&q=80",
+    "description": "Paquete de fideos secos ideal para comercios de barrio."
+  },
+  {
+    "id": 3,
+    "name": "Aceite de girasol 900 ml",
+    "category": "almacen",
+    "type": "aceite",
+    "price": 2100,
+    "stock": 90,
+    "image": "https://images.unsplash.com/photo-1474979266404-7eaacbcd87c5?auto=format&fit=crop&w=900&q=80",
+    "description": "Aceite de girasol en botella, producto basico de almacen."
+  },
+  {
+    "id": 4,
+    "name": "Leche entera 1 L",
+    "category": "lacteos",
+    "type": "leche",
+    "price": 1350,
+    "stock": 80,
+    "image": "https://images.unsplash.com/photo-1563636619-e9143da7973b?auto=format&fit=crop&w=900&q=80",
+    "description": "Leche larga vida en caja individual."
+  },
+  {
+    "id": 5,
+    "name": "Dulce de leche 400 g",
+    "category": "lacteos",
+    "type": "dulce",
+    "price": 1850,
+    "stock": 65,
+    "image": "https://images.unsplash.com/photo-1607920591413-4ec007e70023?auto=format&fit=crop&w=900&q=80",
+    "description": "Dulce de leche clasico para gondola."
+  },
+  {
+    "id": 6,
+    "name": "Gaseosa cola 2.25 L",
+    "category": "bebidas",
+    "type": "gaseosa",
+    "price": 2600,
+    "stock": 75,
+    "image": "https://images.unsplash.com/photo-1622483767028-3f66f32aef97?auto=format&fit=crop&w=900&q=80",
+    "description": "Botella familiar para almacenes, kioscos y despensas."
+  },
+  {
+    "id": 7,
+    "name": "Agua mineral 1.5 L",
+    "category": "bebidas",
+    "type": "agua",
+    "price": 1200,
+    "stock": 110,
+    "image": "https://images.unsplash.com/photo-1564419320461-6870880221ad?auto=format&fit=crop&w=900&q=80",
+    "description": "Agua mineral sin gas para reposicion diaria."
+  },
+  {
+    "id": 8,
+    "name": "Lavandina 1 L",
+    "category": "limpieza",
+    "type": "limpieza",
+    "price": 950,
+    "stock": 100,
+    "image": "https://images.unsplash.com/photo-1585421514284-efb74c2b69ba?auto=format&fit=crop&w=900&q=80",
+    "description": "Producto de limpieza de alta rotacion para comercios."
+  }
+]

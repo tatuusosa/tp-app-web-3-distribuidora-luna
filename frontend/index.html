@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Distribuidora Luna | TP App Web</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./app.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <div>
+      <p class="eyebrow">Mayorista de alimentos</p>
+      <h1>Distribuidora Luna</h1>
+    </div>
+    <button class="cart-button" type="button" data-open-cart>
+      Carrito <span id="cart-count">0</span>
+    </button>
+  </header>
+
+  <main>
+    <section class="toolbar" aria-label="Filtros de productos">
+      <div>
+        <h2>Productos a la venta</h2>
+      <p id="result-summary">Cargando productos...</p>
+      </div>
+      <label>
+        Categoria
+        <select id="category-filter">
+          <option value="">Todas</option>
+        </select>
+      </label>
+    </section>
+
+    <section id="products-grid" class="products-grid" aria-live="polite"></section>
+  </main>
+
+  <aside class="cart-panel" id="cart-panel" aria-hidden="true">
+    <div class="cart-header">
+      <div>
+        <p class="eyebrow">Pedido actual</p>
+        <h2>Carrito</h2>
+      </div>
+      <button class="icon-button" type="button" data-close-cart aria-label="Cerrar carrito">x</button>
+    </div>
+
+    <div id="cart-items" class="cart-items"></div>
+
+    <form id="checkout-form" class="checkout-form">
+      <h3>Datos del comprador</h3>
+      <label>
+        Nombre
+        <input type="text" name="name" autocomplete="name" required>
+      </label>
+      <label>
+        Email
+        <input type="email" name="email" autocomplete="email" required>
+      </label>
+      <label>
+        Telefono
+        <input type="tel" name="phone" autocomplete="tel">
+      </label>
+      <div class="cart-total">
+        <span>Total</span>
+        <strong id="cart-total">$0</strong>
+      </div>
+      <button class="checkout-button" type="submit">Generar compra</button>
+      <p id="checkout-message" class="checkout-message" role="status"></p>
+    </form>
+  </aside>
+</body>
+</html>
